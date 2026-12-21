@@ -1,4 +1,5 @@
-# Visual Studio 2015 user specific files
+# Local IDE files
+/.idea/
 .vs/
 
 # Compiled Object files
@@ -35,6 +36,7 @@
 *.xcodeproj
 *.xcworkspace
 *.sln
+*.slnx
 *.suo
 *.opensdf
 *.sdf
