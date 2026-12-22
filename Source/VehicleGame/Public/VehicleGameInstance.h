@@ -6,9 +6,7 @@
 #include "Engine/GameInstance.h"
 #include "VehicleGameInstance.generated.h"
 
-/**
- * 
- */
+/** Defines the optional game instance type for the VehicleGame project. */
 UCLASS()
 class VEHICLEGAME_API UVehicleGameInstance : public UGameInstance
 {
